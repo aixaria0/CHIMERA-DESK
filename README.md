@@ -6,9 +6,9 @@ CHIMERA is a browser-based research control surface for quantum simulation, proo
 
 ## What is inside
 
-- **Command** — dense mission-control dashboard, live telemetry, certificates, backend health and system events.
+- **Command** — mission-control dashboard with local telemetry, certificate, system-health and event views.
 - **Quantum** — circuit workspace, probability views, qudit teleportation, type and Hoare experiments.
-- **Finance** — simulated technology book, live tape, portfolio weights, VaR and Monte Carlo views.
+- **Finance** — simulated technology book, simulated price tape, portfolio weights, VaR and Monte Carlo views.
 - **Research** — surface-code, magic-state distillation and tensor-network explorations.
 - **Lattice** — seven-node consensus, quorum flow and Byzantine behavior visualization.
 - **Proofs** — consistency, type-system and logic experiments.
@@ -36,4 +36,4 @@ npm run lint
 npm run build
 ```
 
-The project is client-side and does not require private API keys.
+The project is client-side and does not require private API keys. Quantum and market panels are local research simulations, not measurements from hardware or a live trading feed.
